@@ -1,0 +1,113 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package com.mycompany.quickchat;
+import java.util.Scanner;
+/**
+ *
+ * @author Student
+ */
+public class Message {
+   
+    //Declare variables
+    String messageID;
+    String message;
+    String messageHash;
+    String recipient;
+    int numMessagesSent;
+    int totalMessages;
+    
+    public void set(String recipient){//opening
+        this.recipient = recipient;
+    }//closing
+    
+    public void setMessage(String message){//opening
+        this.message = message;
+    }//closing
+    
+    public void setMessageID(String messageID){//opening
+        this.messageID = "1234567890";
+    }//closing
+    
+    public void setTotalMessages(int totalMessages){//opening
+        this.totalMessages = totalMessages + 1;
+    
+    public void setNumMessagesSent(int numMessagesSent){//opening
+        this.numMessagesSent = numMessagesSent;
+    }//closing
+    
+    public void setMessageHash(String messageHash){//opening
+        this.messageHash = messageHash;
+    }//closing
+    
+    //method 1:This method checks if the messageID is not more than 10 charactes
+    public boolean checkMessageID(){
+        if (messageID.length() <= 10){
+            return true;
+        }else{
+            return false;
+        }
+        
+        //method 2: This method checks if the recipient cellnumber is correct
+        public String checkRecipientCell(String recipient){
+            if (recipient.length()<= 10 && recipient.startsWith("+")){
+                return "Cell phone number successfully captured.";
+            }else{
+                return "Cell phone numberis incorrectly formatted and does not contain an international code. Please try again";
+      
+            }
+            //method 3: This method creates method Hash
+            public String createMessageHash(){
+                String first = messageID.substring(0,2);
+                String firstWord  message.split("")[0].toUpperCase();
+                
+                //putit all together
+                String hash = first2 + ":" +numMessageSent + ":" + firstWord;
+                return hash;
+            }
+           
+            //method 4: This method asks the user what to do with the message
+            public String sentMessage(){
+           
+                Scanner scanner = new Scanner(System.in);
+                
+                System.out.println("What would you like to do?");
+                System.out.println("1) Send message");
+                System.out.println("2) Disregard message");
+                System.out.println("3) Store Message to send later");
+                System.out.println("Choose: ");
+                
+                String choice = scanner.nextLine();
+                
+                if (choice.equals("1")){
+                    return"Message successfully sent";
+                }else if (choice.equals("2")){
+                    return "Press 0 to ddelete the message";
+                }else if (choice.equals("3")){
+                    return "Message successflly stored";
+                }else{
+                    return "Invalid oprtion";
+                    
+                    //method 5: This method prints all the details of the message
+                    public String printMessage(){
+                        
+                        String details = "Message ID" + messageID;
+                        "Message Hash" + messageHash;
+                        "Recipient" + recipient;
+                        "Message" + message;
+                        
+                        return details;
+                        
+                    }
+                    //method 6: This method returns the total number of messages sent
+                    public int returnTotalMessage(){
+                        return totalMessages;
+                    }
+                }
+                
+                
+                
+                
+            
+}
